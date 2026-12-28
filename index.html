@@ -2,13 +2,13 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<title>Полусолнце. Комплект «Вена»</title>
-<meta name="description" content="Выкройка юбки и накидки. Покрутите модель, разложите её на детали и скачайте PDF.">
+<title>Полусолнце. Выкройки «Вена» и «Лондон»</title>
+<meta name="description" content="Выкройки: юбка с накидкой и тренч с брюками. Покрутите модель, разложите её на детали и скачайте PDF.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ece5da">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%235a1428' d='M1.5 7h7a3.5 3.5 0 0 0 7 0h7a10.5 10.5 0 0 1-21 0z'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="touch.png">
-<meta property="og:type" content="website"><meta property="og:url" content="https://romantika-dev.github.io/vena/"><meta property="og:title" content="Комплект «Вена»"><meta property="og:site_name" content="Полусолнце"><meta property="og:description" content="Выкройка юбки и накидки. Покрутите модель, разложите её на детали и скачайте PDF."><meta property="og:image" content="https://romantika-dev.github.io/vena/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:url" content="https://romantika-dev.github.io/vena/"><meta property="og:title" content="Выкройки «Вена» и «Лондон»"><meta property="og:site_name" content="Полусолнце"><meta property="og:description" content="Юбка с накидкой и тренч с брюками. Покрутите модель, разложите её на детали и скачайте PDF."><meta property="og:image" content="https://romantika-dev.github.io/vena/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>@font-face {
   font-family: 'Golos Text';
@@ -66,6 +66,7 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
 .quiet{color:var(--mid);font-size:14px}
 .line{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 #brand{position:absolute;left:28px;top:20px;font:400 18px/24px "Tenor Sans",sans-serif;z-index:4;display:flex;gap:9px;align-items:center}#brand svg{width:22px;height:22px;fill:var(--wine)}
+#models{grid-area:1/2;align-self:start;justify-self:start;z-index:5;margin:12px 0 0 10px;display:flex;border:var(--hair);border-radius:23px;background:#fffdfab3;isolation:isolate}#models button{position:relative;padding:0 17px;color:var(--mid);transition:color .2s}#models button::before{content:"";position:absolute;inset:3px;border-radius:20px;background:var(--ink);opacity:0;transition:opacity .25s;z-index:-1}#models [aria-pressed=true]{color:#fffdfa}#models [aria-pressed=true]::before{opacity:1}#models button:hover:not([aria-pressed=true]){color:var(--ink)}
 /* left: photo, drawing or files */
 #side{grid-area:1/1;position:relative}
 .view{position:absolute;inset:0;transition:opacity .4s;opacity:0;visibility:hidden}
@@ -118,8 +119,9 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
 #tabs{position:relative;isolation:isolate;justify-self:start;gap:0;padding:0;margin:0 0 18px 28px;border:var(--hair);border-radius:23px;background:var(--glass)}#tabs button{padding:0 18px}#tabs button::after{display:none}#tabs button::before{content:"";position:absolute;inset:3px;border-radius:20px;background:var(--lift);opacity:0;transition:opacity .25s;z-index:-1}#tabs [aria-pressed=true]::before{opacity:1}
 .dl{position:relative;isolation:isolate;padding:0 15px;text-decoration:none}.dl::before{content:"";position:absolute;inset:5px 0;border:var(--hair);border-radius:18px;background:var(--glass);z-index:-1;transition:background .25s}.dl:hover::before{background:var(--lift)}.acts{gap:0 16px}
 .row{gap:10px}#fit{margin-top:2px}
+@media(max-width:899px) and (min-width:560px){#models{margin:0;position:absolute;left:auto;right:12px;top:4px}#tools{top:60px!important}}
 @media(min-width:900px){body{border:var(--hair);border-radius:26px;box-shadow:0 30px 80px #4a38281f}#info{border-left:var(--hair);padding:0 24px 22px}#stage{padding-right:6px}}
-@media(max-width:1100px) and (min-width:900px){body{grid-template-columns:minmax(0,35fr) minmax(0,39fr) 252px}#info{padding:0 18px 22px}#tabs button{padding:0 14px}#play{gap:10px}#go{min-width:0;padding:0 18px}}
+@media(max-width:1100px) and (min-width:900px){#buy{padding:0 14px;font-size:14px;gap:8px}body{grid-template-columns:minmax(0,35fr) minmax(0,39fr) 252px}#info{padding:0 18px 22px}#tabs button{padding:0 14px}#play{gap:10px}#go{min-width:0;padding:0 18px}}
 @media(max-height:690px) and (min-width:900px){#mid{gap:16px}h1{font-size:44px}#files{padding-top:56px}#draw{padding-top:56px}}
 @media(min-width:900px){#files{padding:60px 20px 52px 28px}#files .doc{padding:9px 0;gap:18px;grid-template-columns:min(92px,11.5svh) minmax(0,1fr)}.doc b{font-size:15px;line-height:1.3}.doc .quiet{font-size:13px;line-height:1.35}}
 @media(min-width:900px) and (max-height:700px){#photo img{width:auto;height:100%;aspect-ratio:848/1264}#files .doc{padding:6px 0}}
@@ -144,7 +146,7 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
  [data-tab=draw] #stage,[data-tab=draw] #stage *,[data-tab=files] #stage,[data-tab=files] #stage *{visibility:hidden!important}
  #side{z-index:1}[data-tab=photo] #side{pointer-events:none}#photo{right:50%;top:50px;bottom:66px;pointer-events:auto}.apart #photo,.near #photo{opacity:0;visibility:hidden}
  #brand{left:16px;top:14px;font-size:17px}
- #mid .t{position:absolute;right:16px;top:12px;z-index:4;display:block;text-align:right}#mid .t h1{font-size:24px;line-height:28px}#mid .t p{display:none}
+ #mid .t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#models{position:absolute;right:12px;left:auto;top:5px;margin:0}#models button{padding:0 14px;font-size:15px}[data-look="1"] #play{grid-template-columns:48px minmax(0,1fr) 48px}[data-look="1"].apart #play{grid-template-columns:minmax(0,1fr)}
  #g3{-webkit-mask:none;mask:none;overflow:clip}
  #tools{display:none}
  #play{padding:0 14px 14px;grid-template-columns:48px minmax(0,1fr) auto 48px;gap:8px;max-width:430px;width:100%;margin:auto}#play button{height:48px}#play .r{width:48px}#go{border-radius:24px;font-size:15px;padding:0 10px;gap:9px}#play #wear{order:0;border-radius:24px;padding:0 14px;font-size:15px;white-space:nowrap}
@@ -170,8 +172,9 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
-<body data-tab="photo">
+<body data-tab="photo" data-look="0">
 <div id="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 7h7a3.5 3.5 0 0 0 7 0h7a10.5 10.5 0 0 1-21 0z"/></svg>Полусолнце</div>
+<div id="models" role="group" aria-label="Модель"><button data-m="0" aria-pressed="true">Вена</button><button data-m="1" aria-pressed="false">Лондон</button></div>
 <section id="side" aria-label="Фото, чертёж и файлы">
   <div id="photo" class="view"><img class="on" src="look-3.jpg" alt="Модель идёт на камеру"><img src="look-1.jpg" alt="Модель в бордовом комплекте, приподнимает край юбки"><img src="look-2.jpg" alt="Модель в повороте, юбка раскрывается волной"><div id="looks" role="group" aria-label="Фотографии"></div></div>
   <div id="draw" class="view"><svg id="sheet" role="img" aria-label="Чертёж всех деталей комплекта"></svg></div>
@@ -184,23 +187,28 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
 </main>
 <aside id="info">
   <div id="mid">
-    <div class="t"><h1>Вена</h1><p style="margin-top:8px">Юбка и накидка</p></div>
+    <div class="t"><h1 id="name">Вена</h1><p style="margin-top:8px" id="what">Юбка и накидка</p></div>
     <div class="row"><div>Размер</div><div id="sizes" role="group" aria-label="Размер EU"></div><p class="quiet" id="fit"></p></div>
     <div class="row"><div>Ткань: <span id="cname">бордо</span></div><div id="sw" role="group" aria-label="Ткань"></div></div>
-    <button id="buy"><span>Получить выкройку</span><span>19 €</span></button>
+    <button id="buy"><span>Получить выкройку</span><span id="price">19 €</span></button>
     <p id="note" class="quiet" role="status">Три PDF: выкройка A4, выкройка A0, инструкция.</p>
   </div>
-  <p class="quiet ex">Пример страницы. Фото созданы ИИ, по выкройке ещё не шили.</p>
+  <p class="quiet ex" id="ex">Пример страницы. Фото созданы ИИ, по выкройке ещё не шили.</p>
 </aside>
 <script src="three.min.js"></script>
 <script src="pattern.js"></script>
+<script src="pattern-2.js"></script>
 <script src="model.js"></script>
 <script>
 {
 // FILES holds every picture and PDF inside the single-file build; without it the page reads them from its folder
 const $=i=>document.getElementById(i),FILES=window.FILES||{},SAVE=!window.VIEW_ONLY,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,small=matchMedia('(max-width:559px)'),press=(box,b)=>{for(const x of box.children)x.setAttribute('aria-pressed',x===b)};
 const src=p=>FILES[p]?`data:image/${p.endsWith('webp')?'webp':'jpeg'};base64,${FILES[p]}`:p;
-const PT=window.PATTERN;let size=38,go3=null;
+// the two looks: words, drawing, files and pictures of each
+const list=(n,a,b,c)=>n+' '+(n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<12||n%100>14)?b:c);
+const LOOKS=[{name:'Вена',what:'Юбка и накидка',price:'19 €',pt:window.PATTERN,pre:'',pics:['look-3.jpg','look-1.jpg','look-2.jpg'],alt:['Модель идёт на камеру','Модель в бордовом комплекте, приподнимает край юбки','Модель в повороте, юбка раскрывается волной'],ex:'Пример страницы. Фото созданы ИИ, по выкройке ещё не шили.',a0:f=>`${f.a0} листа для копицентра`,show:{a4:[14,9,1],a0:[1],book:[7,5,1]},n:{a4:36,a0:2,book:8},cut:s=>s.replace('Юбка, с','С').replace('Юбка, п','П'),cv:'Объёмная фигура в накидке и юбке, вращается мышью, пальцем или стрелками'},
+ {name:'Лондон',what:'Тренч и широкие брюки',price:'29 €',pt:window.PATTERN2,pre:'l-',pics:['lon-1.jpg','lon-2.jpg','lon-3.jpg'],alt:['Тренч и брюки спереди','Воротник, лацканы и пояс крупно','Тренч и брюки сзади'],ex:'Пример страницы. Картинки сделаны из 3D-модели, по выкройке ещё не шили.',a0:f=>`Рулон 84 см, длина ${f.a0} м`,show:{a4:[14,9,1],a0:[1],book:[5,4,1]},n:{a4:64,a0:3,book:7},cut:s=>s,cv:'Объёмная фигура в тренче и брюках, вращается мышью, пальцем или стрелками'}];
+let LK=0,L=LOOKS[0],PT=L.pt,size=38,go3=null,wear3=null;
 for(const m of document.querySelectorAll('#photo img'))if(FILES[m.getAttribute('src')])m.src=src(m.getAttribute('src'));
 // ---------- what stands next to the model
 const tab=v=>{document.body.dataset.tab=v;press($('tabs'),$('tabs').querySelector(`[data-t=${v}]`));shut();if(v=='draw')sheet();if(go3&&v!='files')go3(v=='draw'?2:0)};
@@ -216,16 +224,16 @@ function step(){const n=(shown+1)%3,rest=document.hidden||document.body.dataset.
 $('looks').onclick=e=>{const b=e.target.closest('button');if(b)photo([...$('looks').children].indexOf(b),6900)};next=setTimeout(step,2900);
 // ---------- drawing, millimetres
 function sheet(){const o=PT.sizes[size],el=$('sheet'),W=PT.w,H=o.h,k=Math.min((el.clientWidth||400)/(W+10),(el.clientHeight||700)/(H+10)),fs=Math.max(el.clientHeight<310?10.5:13,Math.min(15,k*37))/k;el.style.setProperty('--fs',fs+'px');el.setAttribute('viewBox',`-5 -5 ${W+10} ${H+10}`);
-  el.innerHTML=o.items.map(p=>p.d+(p.row?`<text x="${p.x}" y="${p.y+fs*1.25}">${p.t.join(', ')}</text>`:`<text x="${p.x}" y="${p.y}">${k>.27?p.t[0]:p.t[0].replace('Юбка, с','С').replace('Юбка, п','П')}</text>${k>.27?`<text x="${p.x}" y="${p.y+fs*1.4}">${p.t[1]}</text>`:''}`)).join('');const b=el.getBBox();if(b.height>H)el.setAttribute('viewBox',`-5 -5 ${W+10} ${b.y+b.height+12}`)}
+  el.innerHTML=o.items.map(p=>p.d+(p.mid?(p.t[0]?`<text text-anchor="middle" transform="translate(${p.x} ${p.y}) rotate(${p.r})" dy="${fs*.35}">${p.t[0]}</text>`:''):p.row?`<text x="${p.x}" y="${p.y+fs*1.25}">${p.t.join(', ')}</text>`:`<text x="${p.x}" y="${p.y}">${k>.27?p.t[0]:L.cut(p.t[0])}</text>${k>.27?`<text x="${p.x}" y="${p.y+fs*1.4}">${p.t[1]}</text>`:''}`)).join('');const b=el.getBBox();if(b.height>H)el.setAttribute('viewBox',`-5 -5 ${W+10} ${b.y+b.height+12}`)}
 new ResizeObserver(()=>sheet()).observe($('sheet'));
 // ---------- the buyer's files
-const pdf=k=>k=='book'?'Вена - инструкция.pdf':`Вена ${size} - выкройка ${k.toUpperCase()}.pdf`;
-function docs(){const f=PT.sizes[size].files;$('docs').innerHTML=[['a4',`Выкройка A4, размер ${size}`,`${f.a4} листов на домашний принтер`,[14,9,1]],['a0',`Выкройка A0, размер ${size}`,`${f.a0} листа для копицентра`,[1]],['book','Инструкция','8 страниц: раскладка и пошив',[7,5,1]]].map(([k,a,b,im])=>`<div class="doc"><button class="pap" data-k="${k}" aria-label="Листать: ${a}">${im.map(i=>`<img src="${src(`p/${k}-${i}.webp`)}" alt="">`).join('')}</button><div><b>${a}</b><span class="quiet">${b}</span><div class="acts">${SAVE?`<a class="dl line" data-d="${k}" href="files/${encodeURIComponent(pdf(k))}" download="${pdf(k)}">Скачать PDF</a>`:''}<button class="line" data-k="${k}">Листать</button></div></div></div>`).join('')}
+const pdf=k=>k=='book'?`${L.name} - инструкция.pdf`:`${L.name} ${size} - выкройка ${k.toUpperCase()}.pdf`;
+function docs(){const f=PT.sizes[size].files;$('docs').innerHTML=[['a4',`Выкройка A4, размер ${size}`,`${list(f.a4,'лист','листа','листов')} на домашний принтер`,L.show.a4],['a0',`Выкройка A0, размер ${size}`,L.a0(f),L.show.a0],['book','Инструкция',`${list(L.n.book,'страница','страницы','страниц')}: раскладка и пошив`,L.show.book]].map(([k,a,b,im])=>`<div class="doc"><button class="pap" data-k="${k}" aria-label="Листать: ${a}">${im.map(i=>`<img src="${src(`p/${L.pre}${k}-${i}.webp`)}" alt="">`).join('')}</button><div><b>${a}</b><span class="quiet">${b}</span><div class="acts">${SAVE?`<a class="dl line" data-d="${k}" href="files/${encodeURIComponent(pdf(k))}" download="${pdf(k)}">Скачать PDF</a>`:''}<button class="line" data-k="${k}">Листать</button></div></div></div>`).join('')}
 function measure(){const o=PT.sizes[size],m=o.m;$('fit').textContent=`Грудь ${m[2]}, талия ${m[0]}, бёдра ${m[1]} см. Ткани ${o.cloth}\u00a0м при ширине 150\u00a0см.`;sheet();docs()}
 $('sizes').innerHTML=Object.keys(PT.sizes).map(s=>`<button data-s="${s}" aria-pressed="${s==size}">${s}</button>`).join('');
 $('sizes').onclick=e=>{const b=e.target.closest('button');if(!b)return;size=+b.dataset.s;press($('sizes'),b);measure()};
-const BOOK={a4:['Выкройка A4',36],a0:['Выкройка A0',2],book:['Инструкция',8]};let doc='a4',pageN=1;
-const turn=d=>{const n=BOOK[doc][1];pageN=(pageN-1+d+n)%n+1;$('rimg').src=src(`p/${doc}-${pageN}.webp`);$('rimg').alt=`${BOOK[doc][0]}, страница ${pageN}`;$('rname').textContent=`${BOOK[doc][0]}, ${pageN} из ${n}${doc!='book'&&size!=38?' (образец 38)':''}`};
+const BOOK={a4:'Выкройка A4',a0:'Выкройка A0',book:'Инструкция'};let doc='a4',pageN=1;
+const turn=d=>{const n=L.n[doc];pageN=(pageN-1+d+n)%n+1;$('rimg').src=src(`p/${L.pre}${doc}-${pageN}.webp`);$('rimg').alt=`${BOOK[doc]}, страница ${pageN}`;$('rname').textContent=`${BOOK[doc]}, ${pageN} из ${n}${doc!='book'&&size!=38?' (образец 38)':''}`};
 function shut(){$('read').hidden=true;$('docs').style.visibility=''}
 $('docs').onclick=e=>{const d=e.target.closest('[data-d]'),b=e.target.closest('button');
   if(d){const n=pdf(d.dataset.d),raw=FILES['files/'+n];if(raw){e.preventDefault();const u=URL.createObjectURL(new Blob([Uint8Array.from(atob(raw),c=>c.charCodeAt(0))],{type:'application/pdf'})),a=document.createElement('a');a.href=u;a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4)}return}
@@ -233,6 +241,10 @@ $('docs').onclick=e=>{const d=e.target.closest('[data-d]'),b=e.target.closest('b
 $('prev').onclick=()=>turn(-1);$('next').onclick=$('rimg').onclick=()=>turn(1);$('shut').onclick=shut;
 addEventListener('keydown',e=>{if($('read').hidden||e.target.id=='pos'||e.target.tagName=='CANVAS')return;if(e.key=='ArrowRight')turn(1);if(e.key=='ArrowLeft')turn(-1);if(e.key=='Escape')shut()});
 $('buy').onclick=()=>{tab('files');document.body.dataset.buy=1;$('note').textContent=SAVE?'Оплаты здесь нет, это пример. Файлы настоящие, скачивайте.':'Оплаты здесь нет, это пример. Файлы можно пролистать.'};
+// ---------- switch the look: words, pictures, drawing, files and the 3D
+function model(n){if(n==LK)return;LK=n;L=LOOKS[n];PT=L.pt;document.body.dataset.look=n;press($('models'),$('models').children[n]);$('name').textContent=L.name;$('what').textContent=L.what;$('price').textContent=L.price;$('ex').textContent=L.ex;shut();
+ clearTimeout(next);pics.forEach((m,i)=>{m.src=src(L.pics[i]);m.alt=L.alt[i];m.classList.remove('was');m.classList.toggle('on',!i)});shown=0;press($('looks'),$('looks').children[0]);next=setTimeout(step,2900);measure();if(wear3)wear3(n);try{history.replaceState(null,'',n?'#london':location.pathname+location.search)}catch(e){}}
+$('models').onclick=e=>{const m=e.target.dataset.m;if(m)model(+m)};
 measure();tab('photo');
 // ---------- 3D
 const D=window.MODEL,stage=$('g3');
@@ -254,8 +266,8 @@ const plane=o=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(9,9),new THREE.Sh
   const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);for(const[p,a]of[[0,1],[.25,.72],[.5,.33],[.75,.09],[1,0]])g.addColorStop(p,`rgba(255,255,255,${a})`);x.fillStyle='#000';x.fillRect(0,0,128,128);x.fillStyle=g;x.fillRect(0,0,128,128);const t=new THREE.CanvasTexture(c);
   for(const[px,pz,w,d,o,ry]of[[-.01,.02,1.15,.88,.24,0],[.078,.000,.13,.20,.66,.10],[-.100,.045,.13,.20,.66,-.12]]){const m=new THREE.Mesh(new THREE.PlaneGeometry(w,d),new THREE.MeshBasicMaterial({color:'#3b2c20',alphaMap:t,transparent:true,depthWrite:false,opacity:o}));m.userData.o=o;m.rotation.set(-Math.PI/2,0,ry);m.position.set(px,FL+.0006,pz);ground.add(m)}
 }
-const uT={value:0},uLine={value:C('#bd8a94')};
-const MORPH='attribute vec3 flat3;attribute vec4 pat;uniform float uT;float mt(float k){float x=clamp(uT*1.5-k*.25,0.,1.);return x*x*(3.-2.*x);}\n',MOVE='float q=mt(pat.w);vec3 transformed=mix(position,flat3,q);';
+const uT={value:0},uLine={value:C('#bd8a94')},uBand={value:C('#5b3b26')};
+const MORPH='attribute vec3 flat3;attribute vec4 pat;attribute float sd;uniform float uT;float mt(float k){float x=clamp(uT*1.5-k*.25,0.,1.);return x*x*(3.-2.*x);}\n',MOVE='float q=mt(pat.w);vec3 transformed=mix(position,flat3,q);';
 const
 // wool: thread, melange, tonal check and a thin light line, all in pattern coordinates, so the grain is true on the body
 WOOL=`{float e=vPat.x,h=vPat.y;vec2 g=vGr;float px=max(length(dFdx(g)),length(dFdy(g)))+1e-6;
@@ -268,12 +280,23 @@ WOOL=`{float e=vPat.x,h=vPat.y;vec2 g=vGr;float px=max(length(dFdx(g)),length(dF
  float d=abs(min(e,h)-.01),pd=max(p2,ph),dash=step(.45,fract((e<h?h:vPat.z)*45.));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.),(1.-smoothstep(.0013,.0013+pd*1.3,d))*dash*smoothstep(.8,1.,uT)*.85);}`,
 WEAVE=`{vec2 g=vGr;float px=max(length(dFdx(g)),length(dFdy(g)))+1e-6;float H=(sin((g.x+g.y)*2094.)*.00022+noi(g*700.)*.0005)*(1.-smoothstep(.0006,.0018,px))+noi(g*150.)*.0009*(1.-smoothstep(.002,.006,px));
  vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition),r1=cross(sy,normal),r2=cross(normal,sx);float dt=dot(sx,r1)*faceDirection;normal=normalize(abs(dt)*normal-sign(dt)*(dFdx(H)*r1+dFdy(H)*r2));}`,
+// cotton gabardine: fine steep twill, brown band along the seam (vPat.y = distance to it), one row of topstitching
+COTTON=`{float e=vPat.x,b=vPat.y;vec2 g=vGr;float px=max(length(dFdx(g)),length(dFdy(g)))+1e-6;
+ float n=noi(g*420.)*.55+noi(g*vec2(1500.,180.))*.45;diffuseColor.rgb*=1.+.07*(n-.5)*(1.-smoothstep(.0008,.003,px));
+ float tw=mix(.5+.5*sin((g.x*1.7+g.y)*3300.),.5,smoothstep(.00035,.001,px));
+ float pb=fwidth(b)+1e-5,bd=1.-smoothstep(.02-pb*.6,.02+pb*.6,b);diffuseColor.rgb=mix(diffuseColor.rgb,uLine,bd);diffuseColor.rgb*=1.-.10*tw;
+ float edge=1.-smoothstep(.0,pb*1.2+.0006,abs(b-.0203));diffuseColor.rgb*=1.-.35*edge;
+ float p2=fwidth(e)+1e-5,seam=(1.-smoothstep(.0007,.0007+p2*1.2,e))*(1.-bd);diffuseColor.rgb*=1.-.45*seam*(1.-uT);
+ float dash=step(.36,fract(vPat.z*230.)),fine=1.-smoothstep(.0012,.0035,px);
+ float st=(1.-smoothstep(.0003,.0003+p2*1.1,abs(e-.006)))*(1.-bd)+(1.-smoothstep(.0003,.0003+pb*1.1,abs(b-.0172)))*.8;diffuseColor.rgb*=1.-.42*min(st,1.)*mix(.55,dash,fine)*(1.-uT);
+ diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.),(1.-smoothstep(.0013,.0013+p2*1.3,abs(e-.01)))*step(.45,fract(vPat.z*45.))*smoothstep(.8,1.,uT)*.9);}`,
+TWILL=WEAVE.replace(/float H=[^;]*;/,'float H=sin((g.x*1.7+g.y)*3300.)*.00007*(1.-smoothstep(.0003,.0009,px));'),
 NOI='float hsh(vec2 p){p=fract(p*vec2(.1031,.1130));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.);}float noi(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hsh(i),hsh(i+vec2(1,0)),f.x),mix(hsh(i+vec2(0,1)),hsh(i+vec2(1,1)),f.x),f.y);}\n';
-const shade=(m,cloth,paint)=>{m.onBeforeCompile=s=>{s.uniforms.uT=uT;s.uniforms.uLine=uLine;const V='attribute float ao;varying float vAo;varying vec3 vO;\n',F='varying float vAo;varying vec3 vO;\n';
-  s.vertexShader=V+(cloth?'attribute float aoIn;attribute vec2 gr;varying float vAi;varying vec4 vPat;varying vec2 vGr;'+MORPH:'')+s.vertexShader.replace('#include <begin_vertex>',cloth?MOVE+'vAo=mix(ao,1.,q);vAi=mix(aoIn,1.,q);vPat=pat;vGr=gr;':'vec3 transformed=position;vAo=ao;vO=position;');
+const shade=(m,cloth,paint)=>{m.onBeforeCompile=s=>{s.uniforms.uT=uT;s.uniforms.uLine=cloth==2?uBand:uLine;const V='attribute float ao;varying float vAo;varying vec3 vO;\n',F='varying float vAo;varying vec3 vO;\n';
+  s.vertexShader=V+(cloth?'attribute float aoIn;attribute vec2 gr;varying float vAi;varying vec4 vPat;varying vec2 vGr;varying float vSd;'+MORPH:'')+s.vertexShader.replace('#include <begin_vertex>',cloth?MOVE+'vAo=mix(ao,1.,q);vAi=mix(aoIn,1.,q);vPat=pat;vGr=gr;vSd=sd;':'vec3 transformed=position;vAo=ao;vO=position;');
   if(cloth)s.vertexShader=s.vertexShader.replace('#include <beginnormal_vertex>','vec3 objectNormal=normalize(mix(normal,vec3(0.,0.,1.),mt(pat.w))+vec3(0.,0.,1e-4));');
-  s.fragmentShader=F+(cloth?'varying float vAi;varying vec4 vPat;varying vec2 vGr;uniform float uT;uniform vec3 uLine;\n'+NOI:'')+s.fragmentShader.replace('#include <aomap_fragment>',`float av=${cloth?'gl_FrontFacing?vAo:vAi*.8':'vAo'};reflectedLight.indirectDiffuse*=mix(.12,1.,av);reflectedLight.indirectSpecular*=av*av;reflectedLight.directDiffuse*=mix(.6,1.,av);`).replace('#include <color_fragment>','#include <color_fragment>\n'+(cloth?WOOL:paint||''));
-  if(cloth)s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\n'+WEAVE)};m.customProgramCacheKey=()=>cloth?'cloth':paint||'plain';return m};
+  s.fragmentShader=F+(cloth?'varying float vAi;varying vec4 vPat;varying vec2 vGr;varying float vSd;uniform float uT;uniform vec3 uLine;\n'+NOI:'')+s.fragmentShader.replace('#include <aomap_fragment>',`float av=${cloth==2?'gl_FrontFacing?vAo:vAi':cloth?'gl_FrontFacing?vAo:vAi*.8':'vAo'};reflectedLight.indirectDiffuse*=mix(.12,1.,av);reflectedLight.indirectSpecular*=av*av;reflectedLight.directDiffuse*=mix(.6,1.,av);`).replace('#include <color_fragment>','#include <color_fragment>\n'+(cloth?cloth==2?COTTON:WOOL:paint||''));
+  if(cloth)s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\n'+(cloth==2?'if(vSd>.5&&uT>.5)normal=-normal;':'')+(cloth==2?TWILL:WEAVE))};m.customProgramCacheKey=()=>cloth?'cloth'+cloth:paint||'plain';return m};
 const body=new THREE.Group();root.add(body);const mats=[];
 const bodyMat=(c,o,paint)=>{const m=shade(new THREE.MeshPhysicalMaterial({color:c,...o}),0,paint);mats.push(m);return m};
 const LOOK={skin:bodyMat('#e9e5df',{roughness:.62,sheen:.25,sheenColor:C('#fff'),sheenRoughness:.6}),top:bodyMat('#f1ede7',{roughness:.92,sheen:.4,sheenColor:C('#fff'),sheenRoughness:.6})};
@@ -303,17 +326,34 @@ for(const j of K.BTN){ // flat buttons, dropped straight onto the closed front
   const n=new V3().crossVectors(at(k,j).sub(at(-1-k,j)),at(0,j-u).sub(at(0,j+u)));if(n.z<0)n.negate();n.normalize();let up=0;
   for(let q=-1-k;q<=k;q++)for(const r of[j-u,j,j+u]){const d=at(q,r).sub(c),h=d.dot(n);if(d.addScaledVector(n,-h).length()<.0115)up=Math.max(up,h)}
   const m=new THREE.Mesh(disk,horn);m.position.copy(c).addScaledVector(n,up+.0024);m.quaternion.setFromUnitVectors(new V3(0,1,0),n);m.castShadow=true;cape.add(m);knobs.push(m)}
-const LABS=[[0,1.95,'Спинка накидки'],[-.2,1.42,'Перед'],[.2,1.42,'Перед'],[.73,1.215,'Стойка',1],[0,.42,'Перед юбки'],[-.60,.70,'Спинка'],[.60,.70,'Спинка'],[-.52,1.10,'Пояс',1]].map(([x,y,a,d])=>{const e=document.createElement('div');e.className='lab'+(d?' d':'');e.textContent=a;stage.append(e);return{v:new V3(x,y,.01),e}});
+const tags=(k,a)=>a.map(([x,y,a,d])=>{const e=document.createElement('div');e.className='lab'+(d?' d':'');e.textContent=a;stage.append(e);return{k,v:new V3(x,y,.01),e,d}});
+const LABS=[...tags(0,[[0,1.95,'Спинка накидки'],[-.2,1.42,'Перед'],[.2,1.42,'Перед'],[.73,1.215,'Стойка',1],[0,.42,'Перед юбки'],[-.60,.70,'Спинка'],[.60,.70,'Спинка'],[-.52,1.10,'Пояс',1]]),...tags(1,[[0,1.76,'Спинка'],[-.575,1.70,'Перед'],[.575,1.70,'Перед'],[-1.09,1.19,'Воротник',1],[1.09,1.10,'Паты',1],[-1.10,1.51,'Рукав',1],[1.10,1.51,'Рукав',1],[-.72,.42,'Зад'],[-.24,.42,'Перед'],[.24,.42,'Перед'],[.72,.42,'Зад'],[0,-.205,'Пояс']])];
+// ---- second look, built when its data arrives: trench and trousers, every point knows its place on the body and in the pattern
+const two=new THREE.Group(),deco=new THREE.Group();two.visible=deco.visible=false;root.add(two,deco);
+const cot=c=>new THREE.MeshPhysicalMaterial({color:'#ad9470',roughness:.88,side:2,sheen:.18,sheenRoughness:.6,sheenColor:C('#ffe9c8'),envMapIntensity:.9}),W2=shade(cot(),2),W3=cot(),horn2=new THREE.MeshPhysicalMaterial({color:'#3a2618',roughness:.3,clearcoat:.5});
+function build2(){const M=window.MODEL2;if(!M||two.children.length)return!!M;
+  const F=(a,k,n,w)=>{const o=new Float32Array(Math.ceil(a.length/w)*n);for(let i=0,q=0;i<a.length;i+=w)for(let c=0;c<n;c++)o[q++]=a[i+c]/k;return o},add=(g,geo,m)=>{const o=new THREE.Mesh(geo,m);o.castShadow=o.receiveShadow=true;o.frustumCulled=false;g.add(o);return o},A=(g,n,a,k)=>g.setAttribute(n,new THREE.BufferAttribute(a,k));
+  const base=d=>{const g=new THREE.BufferGeometry();A(g,'position',F(raw(d.p,Int16Array),16000,3,3),3);if(d.n){const n=raw(d.n,Int8Array);A(g,'normal',F(n,127,3,4),3);A(g,'ao',F(n.subarray(3),127,1,4),1)}g.setIndex(new THREE.BufferAttribute(raw(d.i,Uint16Array),1));return g};
+  const flat=(g,f)=>{const v=f.length/2,o=new Float32Array(v*3);for(let i=0;i<v;i++){o[i*3]=f[i*2]/13000;o[i*3+1]=f[i*2+1]/13000}A(g,'flat3',o,3)};
+  for(const k of['coat','pants']){const d=M[k],g=base(d),f=raw(d.f,Int16Array),e=raw(d.e,Uint8Array),s=raw(d.s,Uint16Array),n=s.length,pat=new Float32Array(n*4),ai=new Float32Array(n);flat(g,f);A(g,'gr',F(raw(d.g,Int16Array),25000,2,2),2);
+    for(let i=0;i<n;i++){pat[i*4]=e[i*4]/1e4;pat[i*4+1]=e[i*4+1]/5e3;pat[i*4+2]=s[i]/1e4;pat[i*4+3]=k=='pants'?1.6:Math.min(1.4,Math.abs(f[i*2]/13000)*.9);ai[i]=e[i*4+2]/255}A(g,'pat',pat,4);A(g,'aoIn',ai,1);A(g,'sd',Float32Array.from({length:n},(_,i)=>e[i*4+3]),1);add(two,g,W2).customDepthMaterial=depth}
+  {const d=M.belt,g=base(d),f=raw(d.f,Int16Array),n=f.length/2,pat=new Float32Array(n*4),gr=new Float32Array(n*2);flat(g,f);for(let i=0;i<n;i++){const x=f[i*2]/13000,y=f[i*2+1]/13000,b=y<0,cx=b?0:1.09,cy=b?-.2:y>1.315?1.39:1.24,w=b?.83:.185,h=b?.06:.05;gr[i*2]=x;gr[i*2+1]=y;pat[i*4]=Math.min(w-Math.abs(x-cx),h-Math.abs(y-cy));pat[i*4+1]=.05;pat[i*4+2]=x+2;pat[i*4+3]=1.2}
+   A(g,'pat',pat,4);A(g,'gr',gr,2);A(g,'aoIn',new Float32Array(n).fill(.6),1);add(two,g,W2).customDepthMaterial=depth}
+  add(deco,base(M.loops),W3);{const g=base(M.buckle);g.computeVertexNormals();add(deco,g,horn2)}
+  for(const[x,y,z,a,b,c]of M.btn){const m=add(deco,disk,horn2),n=new V3(a,b,c);m.position.set(x,y,z).addScaledVector(n,.0028);m.quaternion.setFromUnitVectors(new V3(0,1,0),n);m.scale.setScalar(1.18)}return true}
+function fetch2(ok){if(window.MODEL2)return ok&&ok();let s=document.getElementById('m2');if(!s){s=document.createElement('script');s.id='m2';s.src='model-2.js';document.head.append(s)}if(ok){s.addEventListener('load',ok);s.addEventListener('error',()=>{s.remove();note2('Модель не загрузилась. Нажмите «Лондон» ещё раз.')})}}
+const busy=document.createElement('div');busy.className='lab d';busy.style.cssText='left:50%;top:46%;transform:translate(-50%,-50%);font-size:15px';stage.append(busy);const note2=t=>{busy.textContent=t;busy.style.opacity=t?1:0};
 // ---- cloth colours
-const COL=[['Бордо','#48121f','#bd8a94','#a87680'],['Графит','#3a3b43','#a9adb8','#a7abb5'],['Верблюжий','#b98a55','#f3dfc0','#ffe6c2'],['Тёмно-зелёный','#1f4a3d','#93b9aa','#9cc3b4']];
-$('sw').innerHTML=COL.map((c,i)=>`<button data-c="${i}" aria-label="${c[0]}" aria-pressed="${!i}"><i style="--c:${c[1]};--l:${c[2]}"></i></button>`).join('');
-const dye=i=>{const c=COL[i];for(const m of[WS,WC]){m.color.set(c[1]);m.sheenColor.set(c[3])}uLine.value.set(c[2]);$('cname').textContent=c[0].toLowerCase();wake()};
-$('sw').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('sw'),b);dye(+b.dataset.c)};
+const COLS=[[['Бордо','#48121f','#bd8a94','#a87680'],['Графит','#3a3b43','#a9adb8','#a7abb5'],['Верблюжий','#b98a55','#f3dfc0','#ffe6c2'],['Тёмно-зелёный','#1f4a3d','#93b9aa','#9cc3b4']],
+ [['Песочный','#ad9470','#5a3d2a','#fff0d8',1],['Графит','#3b3d44','#8f929b','#a7abb5'],['Оливковый','#5f6042','#2c2d1e','#c9caa2'],['Бордо','#54161f','#1f0a0e','#b8808c']]],pick=[0,0];
+const swatch=()=>{$('sw').innerHTML=COLS[LK].map((c,i)=>`<button data-c="${i}" aria-label="${c[0]}" aria-pressed="${i==pick[LK]}"><i style="--c:${c[1]};--l:${c[2]}"></i></button>`).join('')};
+const dye=i=>{const c=COLS[LK][i];pick[LK]=i;for(const m of LK?[W2,W3]:[WS,WC]){m.color.set(c[1]);m.sheenColor.set(c[3])}(LK?uBand:uLine).value.set(c[2]);if(LK)for(const l of LABS)if(l.k&&!l.d)l.e.classList.toggle('d',!!c[4]);$('cname').textContent=c[0].toLowerCase();wake()};
+swatch();$('sw').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('sw'),b);dye(+b.dataset.c)};
 // ---- view: pos runs 0 (on the mannequin) - 1 (garments alone) - 2 (flat pieces)
-const TALL=1.738-FL,CAM=[[.86,1.96,.9,0],[.99,1.60,.95,.13],[1.045,2.30,2.24,0]],ss=x=>x*x*(3-2*x),cl=x=>Math.max(0,Math.min(1,x));
+const TALL=1.738-FL,CAM=[[.86,1.96,.9,0],[.99,1.60,.95,.13],[1.045,2.30,2.24,0]],FLAT=[{c:1.045,h:2.30,w:2.24,pc:1.075,ph:2.14},{c:1.035,h:2.80,w:2.90,pc:1.035,ph:2.66}],ss=x=>x*x*(3-2*x),cl=x=>Math.max(0,Math.min(1,x));
 let eye=0,goal=0,pos=calm?0:2,hold=calm?0:.7,yaw=-.38,aim=null,spin=0,pitch=.03,vy=0,fy=0,fp=0,zoom=1,zc=1,auto=!calm,worn=1,wear=true,drag=null,last=0,raf=0,seen=true,idle=0;
 const wake=()=>{idle=0;if(!raf&&seen){last=performance.now();raf=requestAnimationFrame(loop)}};
-const tell=()=>{const flat=goal>1;$('go').lastElementChild.innerHTML=flat?'Собрать<i> обратно</i>':'Разложить<i> на детали</i>';$('stage').classList.toggle('flat',flat);document.body.classList.toggle('apart',flat);const w=$('wear');w.style.opacity=flat?0:1;w.style.visibility=flat?'hidden':'visible'};
+const tell=()=>{const flat=goal>1;$('go').lastElementChild.innerHTML=flat?'Собрать<i> обратно</i>':'Разложить<i> на детали</i>';$('stage').classList.toggle('flat',flat);document.body.classList.toggle('apart',flat);const w=$('wear');w.style.opacity=flat?0:1;w.style.visibility=flat?'hidden':'visible';w.hidden=!!LK};
 go3=g=>{goal=g;hold=0;zoom=1;tell();wake()};
 const flip=()=>go3(goal>1?0:2);$('go').onclick=flip;
 // turn buttons: a press is an eighth of a turn, holding keeps turning
@@ -331,22 +371,26 @@ cv.onpointerup=e=>{pts.delete(e.pointerId);const d=drag;drag=null;if(d&&d[2]<(e.
 cv.onkeydown=e=>{const k={ArrowLeft:-.3,ArrowRight:.3}[e.key];if(k){auto=false;aim=(aim??yaw)+k;e.preventDefault();wake()}else if(e.key=='Enter'||e.key==' '){flip();e.preventDefault()}};
 const fadeMat=(m,v)=>{const h=v<.995;if(m.alphaHash!==h){m.alphaHash=h;m.needsUpdate=true}m.opacity=h?v:1};
 // the mannequin is exactly as tall as the person in the photo beside it and stands on the same floor line
-function same(w,h){if(small.matches){const F=Math.max(2.14*h/(h-48),2.24*h/w);CAM[2][1]=F;CAM[2][0]=1.075+21*F/h}else{CAM[2][0]=1.045;CAM[2][1]=2.30}const im=$('photo').querySelector('img'),b=im.getBoundingClientRect(),s=stage.getBoundingClientRect(),cover=getComputedStyle(im).objectFit!='contain',k=(cover?Math.max:Math.min)(b.width/848,b.height/1264),y0=b.top+(b.height-1264*k)*(cover?small.matches?.5:.6:1);
+function same(w,h){if(small.matches){const f=FLAT[LK],F=Math.max(f.ph*h/(h-48),f.w*h/w);CAM[2][1]=F;CAM[2][2]=f.w;CAM[2][0]=f.pc+21*F/h}else{const f=FLAT[LK];CAM[2]=[f.c,f.h,f.w,0]}const im=$('photo').querySelector('img'),b=im.getBoundingClientRect(),s=stage.getBoundingClientRect(),cover=getComputedStyle(im).objectFit!='contain',k=(cover?Math.max:Math.min)(b.width/848,b.height/1264),y0=b.top+(b.height-1264*k)*(cover?small.matches?.5:.6:1);
   let tall=1264*k*(.949-.056),foot=y0+1264*k*.949-s.top;foot=Math.min(foot,h-6);tall=Math.min(tall,foot-14);let H=TALL*h/tall;H=Math.max(H,.86*h/(small.matches?w/2:w));CAM[0][1]=H;CAM[0][0]=FL-.012+(foot-h/2)*H/h}
 function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;same(w,h);rd.setPixelRatio(Math.min(devicePixelRatio,2));rd.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();wake()}
 function loop(now){raf=0;const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;let mv=0;const go=(a,b,q)=>{mv+=Math.abs(b-a);return calm||Math.abs(b-a)<1e-4?b:a+(b-a)*(1-Math.exp(-dt*q))};
   if(hold>0){hold-=dt;mv=1}else if(pos!==goal){mv=1;if(calm)pos=goal;else{const v=dt*(pos+(goal>pos?1e-6:-1e-6)<1?1.15:.42);pos=goal>pos?Math.min(goal,pos+v):Math.max(goal,pos-v)}}
   const t=cl(pos-1),fd=cl(1-pos),i=pos<1?0:1,u=ss(pos-i),g=CAM[i].map((a,j)=>a+(CAM[i+1][j]-a)*u),f=ss(cl(t*2));uT.value=t;zc=go(zc,zoom,6);document.body.classList.toggle('near',zc>1.12&&pos<1);if(small.matches){const w=stage.clientWidth,h=stage.clientHeight;cam.setViewOffset(w,h,-w/4*ss(cl(1-pos*1.6))*(1-ss(cl((zc-1)*3))),0,w,h)}else if(cam.view)cam.clearViewOffset();
-  $('stage').classList.toggle('dressed',pos<.3);body.visible=fd>.01;for(const m of mats)fadeMat(m,ss(fd));worn=go(worn,wear||pos>.03?1:0,8);cape.visible=worn>.01;fadeMat(WC,worn);cape.position.y=g[3];const kn=Math.max(1e-3,cl(1-t*4)*worn);for(const b of knobs)b.scale.setScalar(kn);
+  $('stage').classList.toggle('dressed',pos<.3);body.visible=fd>.01;for(const m of mats)fadeMat(m,ss(fd));worn=go(worn,wear||pos>.03?1:0,8);const A=!LK;skirt.visible=A;cape.visible=A&&worn>.01;two.visible=!A&&two.children.length>0;deco.visible=two.visible&&t<.02;fadeMat(WC,worn);cape.position.y=g[3];const kn=Math.max(1e-3,cl(1-t*4)*worn);for(const b of knobs)b.scale.setScalar(kn);
   if(!drag){fy=go(fy,0,3);fp=go(fp,0,3);if(spin){yaw+=spin*dt*1.7;mv+=1}else if(aim!=null){yaw=go(yaw,aim,7);if(yaw===aim)aim=null}else if(auto&&f==0&&hold<=0){yaw+=dt*.3;mv+=1}else if(Math.abs(vy)>1e-4){yaw+=vy;vy*=.93;mv+=1}}
   if(f==0&&aim==null&&Math.abs(yaw)>Math.PI)yaw=Math.atan2(Math.sin(yaw),Math.cos(yaw));
   const Y=yaw*(1-f)+fy*f,X=pitch*(1-f)+fp*f;
   ground.visible=pos<1;for(const m of ground.children)m.material.opacity=m.userData.o*fd;table.material.opacity=.34*t;table.visible=t>.5;table.rotation.y=Y;root.rotation.y=Y;
   const H=g[1]/zc,Wd=g[2]/zc,q=Math.tan(cam.fov*Math.PI/360),dist=Math.max(H/2/q,Wd/2/q/cam.aspect),cy=g[0]+(zc>1?(1.02-g[0])*fd*cl((zc-1)*1.5):0);cam.position.set(0,cy+eye+Math.sin(X)*dist,Math.cos(X)*dist);cam.lookAt(0,cy+eye,0);
-  rd.render(sc,cam);const w=stage.clientWidth,h=stage.clientHeight;for(const l of LABS){const on=t>.985;l.e.style.opacity=on?1:0;if(on){const p=l.v.clone().applyMatrix4(root.matrixWorld).project(cam);l.e.style.transform=`translate(${(p.x+1)/2*w}px,${(1-p.y)/2*h}px) translate(-50%,-50%)`}}
+  rd.render(sc,cam);const w=stage.clientWidth,h=stage.clientHeight;for(const l of LABS){const on=t>.985&&l.k==LK&&(l.k?two.visible:true);l.e.style.opacity=on?1:0;if(on){const p=l.v.clone().applyMatrix4(root.matrixWorld).project(cam);l.e.style.transform=`translate(${(p.x+1)/2*w}px,${(1-p.y)/2*h}px) translate(-50%,-50%)`}}
   if(mv>1e-3||drag||++idle<4)raf=requestAnimationFrame(loop)}
 const roV=new ResizeObserver(resize);roV.observe(stage);roV.observe($('photo'));const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)wake()});io.observe(stage);tell();resize();
-window.demo={tab,go:go3,get pos(){return pos},get yaw(){return yaw},get zoom(){return zc},look:LOOK,at:p=>{pos=goal=p;hold=0;auto=false;tell();wake()},turn:(y,p=.03,z=1)=>{auto=false;vy=0;aim=null;yaw=y;pitch=p;zoom=zc=z;wake()},eye:v=>{eye=v;wake()}};
+// the other look: its shape comes as a separate file, asked for ahead of time
+wear3=n=>{swatch();dye(pick[n]);wear=true;$('wear').textContent='Снять накидку';$('wear').setAttribute('aria-pressed',true);cv.setAttribute('aria-label',L.cv);note2('');const go=()=>{if(LK==1&&build2()){note2('');resize();wake()}};if(n){if(!window.MODEL2)note2('Загружаю модель');fetch2(go)}zoom=1;tell();resize();wake()};
+setTimeout(()=>fetch2(()=>{setTimeout(()=>{build2();if(LK)go3(goal)},60)}),2500);
+if(location.hash=='#london')model(1);
+window.demo={tab,model,go:go3,get ready(){return!LK||two.children.length>0},get pos(){return pos},get yaw(){return yaw},get zoom(){return zc},look:LOOK,at:p=>{pos=goal=p;hold=0;auto=false;tell();wake()},turn:(y,p=.03,z=1)=>{auto=false;vy=0;aim=null;yaw=y;pitch=p;zoom=zc=z;wake()},eye:v=>{eye=v;wake()}};
 }
 }
 </script>
