@@ -118,7 +118,7 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
 #tabs{position:relative;isolation:isolate;justify-self:start;gap:0;padding:0;margin:0 0 18px 28px;border:var(--hair);border-radius:23px;background:var(--glass)}#tabs button{padding:0 18px}#tabs button::after{display:none}#tabs button::before{content:"";position:absolute;inset:3px;border-radius:20px;background:var(--lift);opacity:0;transition:opacity .25s;z-index:-1}#tabs [aria-pressed=true]::before{opacity:1}
 .dl{position:relative;isolation:isolate;padding:0 15px;text-decoration:none}.dl::before{content:"";position:absolute;inset:5px 0;border:var(--hair);border-radius:18px;background:var(--glass);z-index:-1;transition:background .25s}.dl:hover::before{background:var(--lift)}.acts{gap:0 16px}
 .row{gap:10px}#fit{margin-top:2px}
-@media(min-width:900px){#tabs [data-t=model]{display:none}body{border:var(--hair);border-radius:26px;box-shadow:0 30px 80px #4a38281f}#info{border-left:var(--hair);padding:0 24px 22px}#stage{padding-right:6px}}
+@media(min-width:900px){body{border:var(--hair);border-radius:26px;box-shadow:0 30px 80px #4a38281f}#info{border-left:var(--hair);padding:0 24px 22px}#stage{padding-right:6px}}
 @media(max-width:1100px) and (min-width:900px){body{grid-template-columns:minmax(0,35fr) minmax(0,39fr) 252px}#info{padding:0 18px 22px}#tabs button{padding:0 14px}#play{gap:10px}#go{min-width:0;padding:0 18px}}
 @media(max-height:690px) and (min-width:900px){#mid{gap:16px}h1{font-size:44px}#files{padding-top:56px}#draw{padding-top:56px}}
 @media(min-width:900px){#files{padding:60px 20px 52px 28px}#files .doc{padding:9px 0;gap:18px;grid-template-columns:min(92px,11.5svh) minmax(0,1fr)}.doc b{font-size:15px;line-height:1.3}.doc .quiet{font-size:13px;line-height:1.35}}
@@ -134,21 +134,22 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
  #mid .row{grid-template-columns:auto 1fr;align-items:center;gap:0 16px}#fit{display:none}#sw{justify-self:end;padding:0 4px}#mid{gap:8px 20px}
  #buy{min-height:50px;margin-top:4px}#note{min-height:0;margin:4px 0 0;font-size:13px}.ex{font-size:13px}
 }
-@media(min-width:560px) and (max-width:899px){#go i{display:none}#tabs{align-self:end}#read .bar{gap:0}#read .bar span{font-size:14px;white-space:nowrap}#read .bar button{padding:0}#tabs [data-t=model]{display:none}.doc .quiet{font-size:13px;line-height:1.35;display:block}.doc b{font-size:15px;line-height:1.3}}
+@media(min-width:560px) and (max-width:899px){#go i{display:none}#tabs{align-self:end}#read .bar{gap:0}#read .bar span{font-size:14px;white-space:nowrap}#read .bar button{padding:0}.doc .quiet{font-size:13px;line-height:1.35;display:block}.doc b{font-size:15px;line-height:1.3}}
 @media(max-width:559px){
  /* phone: the garment owns the screen, everything to press sits in one sheet under the thumb */
  html{background:var(--sheet)}
  body{grid-template:minmax(0,1fr) auto auto/minmax(0,1fr);min-height:520px;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
  #side,#stage{grid-area:1/1}
- body:not([data-tab=model]) #stage,body:not([data-tab=model]) #stage *,[data-tab=model] #side{visibility:hidden!important}
+ /* the look: photo on the left half, the same outfit in 3D on the right half; taking it apart or zooming gives 3D the whole width */
+ [data-tab=draw] #stage,[data-tab=draw] #stage *,[data-tab=files] #stage,[data-tab=files] #stage *{visibility:hidden!important}
+ #side{z-index:1}[data-tab=photo] #side{pointer-events:none}#photo{right:50%;top:50px;bottom:66px;pointer-events:auto}.apart #photo,.near #photo{opacity:0;visibility:hidden}
  #brand{left:16px;top:14px;font-size:17px}
- #mid .t{position:absolute;left:16px;top:52px;z-index:4;display:block;transition:opacity .3s}#mid .t h1{font-size:40px}#mid .t p{font-size:13px;margin:6px 0 0!important}
- #stage.near~#info .t,[data-tab=draw] #mid .t,[data-tab=files] #mid .t{opacity:0;visibility:hidden}
- #g3{-webkit-mask:none;mask:none;overflow:clip}#stage.flat~#info .t{opacity:0;visibility:hidden}
- #tools{top:0;right:4px}#tools .z{display:none}#tools{right:16px}#tools #wear{margin-bottom:8px;padding:0 14px;font-size:14px;min-height:40px}
- #play{padding:0 16px 14px;grid-template-columns:50px minmax(0,1fr) 50px;gap:10px;max-width:430px;width:100%;margin:auto}#play button{height:50px;}#play .r{width:50px}#go{border-radius:25px;font-size:16px}
- .flat #play{grid-template-columns:0 minmax(0,1fr) 0;gap:0}.flat #play .r{width:0;min-width:0;border:0;overflow:hidden}
- #photo img{width:auto;max-width:100%;height:100%;aspect-ratio:848/1264;object-fit:cover;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-over;mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+ #mid .t{position:absolute;right:16px;top:12px;z-index:4;display:block;text-align:right}#mid .t h1{font-size:24px;line-height:28px}#mid .t p{display:none}
+ #g3{-webkit-mask:none;mask:none;overflow:clip}
+ #tools{display:none}
+ #play{padding:0 14px 14px;grid-template-columns:48px minmax(0,1fr) auto 48px;gap:8px;max-width:430px;width:100%;margin:auto}#play button{height:48px}#play .r{width:48px}#go{border-radius:24px;font-size:15px;padding:0 10px;gap:9px}#play #wear{order:0;border-radius:24px;padding:0 14px;font-size:15px;white-space:nowrap}
+ body:not(.apart) #go i{display:none}.apart #play{grid-template-columns:minmax(0,1fr)}.apart #play .r,.apart #wear{display:none}
+ #photo img{inset:auto;left:50%;top:max(0px,(100cqh - 16px - 212cqw)*.6);width:auto;max-width:none;height:min(100cqh - 16px,212cqw);aspect-ratio:848/1264;margin:0;transform:translateX(-50%);object-fit:fill;-webkit-mask:linear-gradient(transparent,#000 5%,#000 95%,transparent),linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 5%,#000 95%,transparent) intersect,linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
  #photo{touch-action:pan-y}#looks{right:0;left:0;top:auto;bottom:0;transform:none;grid-auto-flow:column;justify-content:center}
  #tabs{z-index:2;justify-self:stretch;margin:0;padding:12px 14px 4px;background:var(--sheet);border:0;border-top:var(--hair);border-radius:24px 24px 0 0;box-shadow:0 -12px 30px #4a382812}#tabs::after{content:"";position:absolute;inset:12px 14px 4px;border:var(--hair);border-radius:22px;pointer-events:none}
  #tabs button{flex:1;height:44px;padding:0;font-size:15px}#tabs button::before{background:var(--stone)}#tabs [aria-pressed=true]{font-weight:500}
@@ -161,8 +162,9 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
  #draw{padding:50px 16px 12px}#files{padding:54px 16px 6px;align-content:center}#read{padding:46px 12px 0 16px}
  .doc:first-of-type{border-top:0}.doc{grid-template-columns:min(80px,11svh) minmax(0,1fr);gap:20px;padding:min(12px,1.4svh) 0}.dl,.acts button{font-size:15px}
 }
-@media(max-width:559px) and (max-height:600px){#mid .t h1{font-size:32px}#mid .t{top:44px}#tabs{padding-top:6px}#tabs::after{inset:6px 14px 4px}#buy{min-height:48px}#go{padding:0 6px;font-size:15px;gap:8px}#files{padding:44px 16px 0}.doc{padding:2px 0;grid-template-columns:54px minmax(0,1fr)}.doc b{font-size:15px}.doc .quiet{font-size:13px;line-height:1.3}#draw{padding:44px 16px 8px}.ex,#note{margin-top:5px}}
-@media(max-width:385px){#go{padding:0 6px;font-size:15px;gap:8px}#play{padding:0 14px 14px;gap:8px}}
+@media(max-width:559px) and (max-height:600px){#tabs{padding-top:6px}#tabs::after{inset:6px 14px 4px}#buy{min-height:48px}#files{padding:44px 16px 0}.doc{padding:2px 0;grid-template-columns:54px minmax(0,1fr)}.doc b{font-size:15px}.doc .quiet{font-size:13px;line-height:1.3}#draw{padding:44px 16px 8px}.ex,#note{margin-top:5px}}
+@media(max-width:370px){#go,#play #wear{font-size:14px!important}}
+@media(max-width:400px){#go svg{display:none}#go{padding:0 6px}#play #wear{padding:0 12px}#play{gap:7px}}
 @media(max-width:559px){#g3 .lab{font-size:12px!important}}
 @media(max-height:480px){#g3 canvas{touch-action:pan-y}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -175,7 +177,7 @@ button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible{ou
   <div id="draw" class="view"><svg id="sheet" role="img" aria-label="Чертёж всех деталей комплекта"></svg></div>
   <div id="files" class="view"><div id="docs"></div><div id="read" hidden><div class="bar"><span id="rname"></span><button id="prev" aria-label="Предыдущая страница">←</button><button id="next" aria-label="Следующая страница">→</button><button id="shut" class="line">Закрыть</button></div><figure><img id="rimg" alt=""></figure></div></div>
 </section>
-<div id="tabs" role="group" aria-label="Что показать рядом с моделью"><button data-t="model">3D</button><button data-t="photo">Фото</button><button data-t="draw">Чертёж</button><button data-t="files">Файлы</button></div>
+<div id="tabs" role="group" aria-label="Что показать рядом с моделью"><button data-t="photo">Фото</button><button data-t="draw">Чертёж</button><button data-t="files">Файлы</button></div>
 <main id="stage">
   <div id="g3"><div id="wait"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 7h7a3.5 3.5 0 0 0 7 0h7a10.5 10.5 0 0 1-21 0z"/></svg><span>Одеваю манекен</span></div><div id="tools"><button id="wear" class="line" aria-pressed="true">Снять накидку</button><button class="z" id="zout" aria-label="Отдалить">−</button><button class="z" id="zin" aria-label="Приблизить">+</button></div></div>
   <div id="play"><button class="r" id="rl" aria-label="Повернуть влево"><svg viewBox="0 0 24 24"><path d="M4 12.5c0 2.8 3.6 5 8 5s8-2.2 8-5-3.6-5-8-5c-1.7 0-3.3.3-4.6.9"/><path d="M10.2 5.2 7.2 8.5l3.6 2.5"/></svg></button><button id="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5a9 9 0 0 1 18 0zM3 13h8v8a8 8 0 0 1-8-8zM21 13h-8v8a8 8 0 0 0 8-8z"/></svg><span>Разложить<i> на детали</i></span></button><button class="r" id="rr" aria-label="Повернуть вправо"><svg viewBox="0 0 24 24"><path d="M20 12.5c0 2.8-3.6 5-8 5s-8-2.2-8-5 3.6-5 8-5c1.7 0 3.3.3 4.6.9"/><path d="m13.8 5.2 3 3.3-3.6 2.5"/></svg></button></div>
@@ -201,9 +203,9 @@ const src=p=>FILES[p]?`data:image/${p.endsWith('webp')?'webp':'jpeg'};base64,${F
 const PT=window.PATTERN;let size=38,go3=null;
 for(const m of document.querySelectorAll('#photo img'))if(FILES[m.getAttribute('src')])m.src=src(m.getAttribute('src'));
 // ---------- what stands next to the model
-const tab=v=>{document.body.dataset.tab=v;press($('tabs'),$('tabs').querySelector(`[data-t=${v}]`));shut();if(v=='draw')sheet();if(go3&&v!='files'&&v!='model')go3(v=='draw'?2:0)};
+const tab=v=>{document.body.dataset.tab=v;press($('tabs'),$('tabs').querySelector(`[data-t=${v}]`));shut();if(v=='draw')sheet();if(go3&&v!='files')go3(v=='draw'?2:0)};
 $('tabs').onclick=e=>{const v=e.target.dataset.t;if(v)tab(v)};
-small.onchange=()=>{if(!small.matches&&document.body.dataset.tab=='model')tab('photo')};
+const seat=()=>small.matches?$('play').insertBefore($('wear'),$('rr')):$('tools').prepend($('wear'));seat();small.addEventListener('change',seat);
 let sx=null;$('photo').ontouchstart=e=>{sx=e.touches[0].clientX};$('photo').ontouchend=e=>{const d=e.changedTouches[0].clientX-sx,l=[...$('looks').children];if(Math.abs(d)>36)l[(l.findIndex(b=>b.getAttribute('aria-pressed')=='true')+(d<0?1:2))%3].click()};
 $('looks').innerHTML=[1,2,3].map(i=>`<button aria-label="Фото ${i}" aria-pressed="${i==1}"><i></i></button>`).join('');
 const pics=[...$('photo').querySelectorAll('img')];let shown=0,next=0,rested=0;
@@ -231,7 +233,7 @@ $('docs').onclick=e=>{const d=e.target.closest('[data-d]'),b=e.target.closest('b
 $('prev').onclick=()=>turn(-1);$('next').onclick=$('rimg').onclick=()=>turn(1);$('shut').onclick=shut;
 addEventListener('keydown',e=>{if($('read').hidden||e.target.id=='pos'||e.target.tagName=='CANVAS')return;if(e.key=='ArrowRight')turn(1);if(e.key=='ArrowLeft')turn(-1);if(e.key=='Escape')shut()});
 $('buy').onclick=()=>{tab('files');document.body.dataset.buy=1;$('note').textContent=SAVE?'Оплаты здесь нет, это пример. Файлы настоящие, скачивайте.':'Оплаты здесь нет, это пример. Файлы можно пролистать.'};
-measure();tab(small.matches?'model':'photo');
+measure();tab('photo');
 // ---------- 3D
 const D=window.MODEL,stage=$('g3');
 if(!window.THREE||!D){$('wait').textContent='3D-модель не загрузилась. Чертёж и файлы работают.';$('play').hidden=$('tools').hidden=true}else{
@@ -311,7 +313,7 @@ $('sw').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('sw'
 const TALL=1.738-FL,CAM=[[.86,1.96,.9,0],[.99,1.60,.95,.13],[1.045,2.30,2.24,0]],ss=x=>x*x*(3-2*x),cl=x=>Math.max(0,Math.min(1,x));
 let eye=0,goal=0,pos=calm?0:2,hold=calm?0:.7,yaw=-.38,aim=null,spin=0,pitch=.03,vy=0,fy=0,fp=0,zoom=1,zc=1,auto=!calm,worn=1,wear=true,drag=null,last=0,raf=0,seen=true,idle=0;
 const wake=()=>{idle=0;if(!raf&&seen){last=performance.now();raf=requestAnimationFrame(loop)}};
-const tell=()=>{const flat=goal>1;$('go').lastElementChild.innerHTML=flat?'Собрать<i> обратно</i>':'Разложить<i> на детали</i>';$('stage').classList.toggle('flat',flat);const w=$('wear');w.style.opacity=flat?0:1;w.style.visibility=flat?'hidden':'visible'};
+const tell=()=>{const flat=goal>1;$('go').lastElementChild.innerHTML=flat?'Собрать<i> обратно</i>':'Разложить<i> на детали</i>';$('stage').classList.toggle('flat',flat);document.body.classList.toggle('apart',flat);const w=$('wear');w.style.opacity=flat?0:1;w.style.visibility=flat?'hidden':'visible'};
 go3=g=>{goal=g;hold=0;zoom=1;tell();wake()};
 const flip=()=>go3(goal>1?0:2);$('go').onclick=flip;
 // turn buttons: a press is an eighth of a turn, holding keeps turning
@@ -329,12 +331,12 @@ cv.onpointerup=e=>{pts.delete(e.pointerId);const d=drag;drag=null;if(d&&d[2]<(e.
 cv.onkeydown=e=>{const k={ArrowLeft:-.3,ArrowRight:.3}[e.key];if(k){auto=false;aim=(aim??yaw)+k;e.preventDefault();wake()}else if(e.key=='Enter'||e.key==' '){flip();e.preventDefault()}};
 const fadeMat=(m,v)=>{const h=v<.995;if(m.alphaHash!==h){m.alphaHash=h;m.needsUpdate=true}m.opacity=h?v:1};
 // the mannequin is exactly as tall as the person in the photo beside it and stands on the same floor line
-function same(w,h){if(small.matches){const H=Math.max(TALL*h/(h-26),.80*h/w);CAM[0][1]=H;CAM[0][0]=FL-.012+(h/2-10)*H/h;const F=Math.max(2.14*h/(h-48),2.24*h/w);CAM[2][1]=F;CAM[2][0]=1.075+21*F/h;return}CAM[2][0]=1.045;CAM[2][1]=2.30;const im=$('photo').querySelector('img'),b=im.getBoundingClientRect(),s=stage.getBoundingClientRect(),cover=getComputedStyle(im).objectFit!='contain',k=(cover?Math.max:Math.min)(b.width/848,b.height/1264),y0=b.top+(b.height-1264*k)*(cover?.6:1);
-  let tall=1264*k*(.949-.056),foot=y0+1264*k*.949-s.top;foot=Math.min(foot,h-6);tall=Math.min(tall,foot-14);let H=TALL*h/tall;H=Math.max(H,.86*h/w);CAM[0][1]=H;CAM[0][0]=FL-.012+(foot-h/2)*H/h}
+function same(w,h){if(small.matches){const F=Math.max(2.14*h/(h-48),2.24*h/w);CAM[2][1]=F;CAM[2][0]=1.075+21*F/h}else{CAM[2][0]=1.045;CAM[2][1]=2.30}const im=$('photo').querySelector('img'),b=im.getBoundingClientRect(),s=stage.getBoundingClientRect(),cover=getComputedStyle(im).objectFit!='contain',k=(cover?Math.max:Math.min)(b.width/848,b.height/1264),y0=b.top+(b.height-1264*k)*(cover?small.matches?.5:.6:1);
+  let tall=1264*k*(.949-.056),foot=y0+1264*k*.949-s.top;foot=Math.min(foot,h-6);tall=Math.min(tall,foot-14);let H=TALL*h/tall;H=Math.max(H,.86*h/(small.matches?w/2:w));CAM[0][1]=H;CAM[0][0]=FL-.012+(foot-h/2)*H/h}
 function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;same(w,h);rd.setPixelRatio(Math.min(devicePixelRatio,2));rd.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();wake()}
 function loop(now){raf=0;const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;let mv=0;const go=(a,b,q)=>{mv+=Math.abs(b-a);return calm||Math.abs(b-a)<1e-4?b:a+(b-a)*(1-Math.exp(-dt*q))};
   if(hold>0){hold-=dt;mv=1}else if(pos!==goal){mv=1;if(calm)pos=goal;else{const v=dt*(pos+(goal>pos?1e-6:-1e-6)<1?1.15:.42);pos=goal>pos?Math.min(goal,pos+v):Math.max(goal,pos-v)}}
-  const t=cl(pos-1),fd=cl(1-pos),i=pos<1?0:1,u=ss(pos-i),g=CAM[i].map((a,j)=>a+(CAM[i+1][j]-a)*u),f=ss(cl(t*2));uT.value=t;zc=go(zc,zoom,6);$('stage').classList.toggle('near',zc>1.15&&pos<1);
+  const t=cl(pos-1),fd=cl(1-pos),i=pos<1?0:1,u=ss(pos-i),g=CAM[i].map((a,j)=>a+(CAM[i+1][j]-a)*u),f=ss(cl(t*2));uT.value=t;zc=go(zc,zoom,6);document.body.classList.toggle('near',zc>1.12&&pos<1);if(small.matches){const w=stage.clientWidth,h=stage.clientHeight;cam.setViewOffset(w,h,-w/4*ss(cl(1-pos*1.6))*(1-ss(cl((zc-1)*3))),0,w,h)}else if(cam.view)cam.clearViewOffset();
   $('stage').classList.toggle('dressed',pos<.3);body.visible=fd>.01;for(const m of mats)fadeMat(m,ss(fd));worn=go(worn,wear||pos>.03?1:0,8);cape.visible=worn>.01;fadeMat(WC,worn);cape.position.y=g[3];const kn=Math.max(1e-3,cl(1-t*4)*worn);for(const b of knobs)b.scale.setScalar(kn);
   if(!drag){fy=go(fy,0,3);fp=go(fp,0,3);if(spin){yaw+=spin*dt*1.7;mv+=1}else if(aim!=null){yaw=go(yaw,aim,7);if(yaw===aim)aim=null}else if(auto&&f==0&&hold<=0){yaw+=dt*.3;mv+=1}else if(Math.abs(vy)>1e-4){yaw+=vy;vy*=.93;mv+=1}}
   if(f==0&&aim==null&&Math.abs(yaw)>Math.PI)yaw=Math.atan2(Math.sin(yaw),Math.cos(yaw));
