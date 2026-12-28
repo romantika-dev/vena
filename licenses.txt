@@ -1,0 +1,3 @@
+three.js r160 - MIT License, https://threejs.org
+Tenor Sans, Golos Text - SIL Open Font License 1.1, https://openfontlicense.org
+Mannequin based on the MakeHuman base mesh - CC0 1.0, http://www.makehumancommunity.org
